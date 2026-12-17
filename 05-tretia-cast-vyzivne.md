@@ -44,6 +44,11 @@ Odseky 6 a 7 reagujú na moderné formy starostlivosti o dieťa po rozvode alebo
 >
 > *(3) Ak to majetkové pomery povinného rodiča dovoľujú, za odôvodnené potreby dieťaťa možno považovať aj tvorbu úspor. V takom prípade súd uvedie pri určení výživného sumu výživného, ktorá je určená na tvorbu úspor, a uloží povinnému rodičovi, aby túto sumu poukazoval na osobitný účet maloletého dieťaťa, ktorý v prospech neho zriadi rodič, ktorému bolo maloleté dieťa zverené do osobnej starostlivosti. Na nakladanie s prostriedkami na účte maloletého dieťaťa je potrebný súhlas súdu.*
 
+**Judikatúra (z miestnych zdrojov) — § 63**
+
+- <a name="jud-sk-127163"></a>*NS SR* [1Cdo/78/2019](https://www.nsud.sk/data/att/289/515029.c5a71f.pdf#page=5) — 2020-02-26, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-1Cdo-78-2019.md)
+  > „Podmienkou rozhodnutia v zmysle § 63 ods. 3 zákona o rodine je kvalifikované zistenie majetkových pomerov povinného rodiča.“
+
 **Výklad:**
 
 Ustanovenie osobitne rieši dôkaznú situáciu u rodičov, ktorých príjmy neplynú zo závislej činnosti (typicky samostatne zárobkovo činné osoby, spoločníci obchodných spoločností a pod.), kde je transparentnosť príjmov horšie zisťovateľná ako pri zamestnancoch. Takýto rodič má aktívnu dôkaznú povinnosť — preukázať príjmy, predložiť podklady o majetkových pomeroch a umožniť súdu sprístupnenie chránených údajov. Sankciou za nesplnenie tejto povinnosti je vyvrátiteľná (formuláciou zákona skôr nevyvrátiteľná v rámci konania, pokiaľ si povinnosť nesplní) domnienka, že jeho priemerný mesačný príjem predstavuje dvadsaťnásobok životného minima — ide o citeľný fiškálny nástroj motivujúci k súčinnosti so súdom.
