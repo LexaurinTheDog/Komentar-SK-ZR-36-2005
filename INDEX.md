@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 36/2005 Z. z., o rodine
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 36/2005 Z. z., o rodine
 - [01-prva-cast-prva-druha-hlava.md](01-prva-cast-prva-druha-hlava.md) — Prvá časť, Prvá a Druhá hlava — Vznik manželstva, Okolnosti vylučujúce uzavretie manželstva (§ 1 – § 17)
 - [02-prva-cast-tretia-piata-hlava.md](02-prva-cast-tretia-piata-hlava.md) — Prvá časť, Tretia až Piata hlava — Vzťahy medzi manželmi, Zánik manželstva smrťou alebo vyhlásením za mŕtveho, Rozvod manželstva (§ 18 – § 27)
