@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 36/2005 Z. z., o rodine
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Zákon o rodine (ZR)** — základný kódex slovenského rodinného práva, ktorý upravuje manželstvo, vzťahy medzi rodičmi a deťmi, výživné, určenie rodičovstva a osvojenie. Zákon nadobudol účinnosť 1. apríla 2005. Má päť častí: **Manželstvo** (§ 1 – § 27 — vznik manželstva, okolnosti vylučujúce uzavretie manželstva, vzťahy medzi manželmi, zánik manželstva), **Vzťahy medzi rodičmi, deťmi a ostatnými príbuznými** (§ 28 – § 61 — rodičovské práva a povinnosti, náhradná starostlivosť, poručníctvo a opatrovníctvo), **Výživné** (§ 62 – § 81), **Určenie rodičovstva a osvojenie** (§ 82 – § 109) a **Spoločné, prechodné a zrušovacie ustanovenia** (§ 110 – § 120).
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia; judikatúra a kazuistika budú doplnené neskôr, rovnako ako u sesterských komentárov [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001), [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015), [Komentar-SK-TP-301-2005](https://github.com/LexaurinTheDog/Komentar-SK-TP-301-2005) a [Komentar-SK-DP-563-2009](https://github.com/LexaurinTheDog/Komentar-SK-DP-563-2009).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia.
 
 ## Základné údaje
 

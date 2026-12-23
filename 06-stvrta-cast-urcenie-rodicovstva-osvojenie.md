@@ -230,6 +230,11 @@ Osobitne sa rieši situácia úmrtia samotného dieťaťa: potomkovia (napr. det
 >
 > *(3) Ak jeden z rodičov nežije, môže dieťa podať návrh na zapretie otcovstva proti druhému rodičovi; ak nežije ani jeden z rodičov, návrh nemožno podať.*
 
+**Judikatúra (z miestnych zdrojov) — § 96**
+
+- <a name="jud-sk-137212"></a>*NS SR* [8Cdo/130/2017](https://www.nsud.sk/data/att/616/644757.2826c2.pdf#page=7) — 2018-05-29, PDF, s. 7 · [karta rozhodnutia](judikatura/NS-SR-8Cdo-130-2017.md)
+  > „Naostatok, ustanovenie § 96 zákona o rodine možno považovať inter alia aj za premietnutie čl. 7 ods. 1 Dohovoru do slovenského právneho poriadku.“
+
 **Výklad:**
 
 Ustanovenie zavádza dvojfázový mechanizmus umožňujúci samotnému dieťaťu iniciovať zapretie otcovstva aj po tom, čo rodičom márne uplynuli ich vlastné (kratšie) zákonné lehoty na zapretie. V prvej fáze súd na návrh dieťaťa posudzuje len prípustnosť takéhoto zapretia z hľadiska záujmu dieťaťa; dieťa musí byť v tomto konaní zastúpené kolíznym opatrovníkom, čo garantuje nezávislé posúdenie jeho záujmov oddelené od záujmov rodičov.
