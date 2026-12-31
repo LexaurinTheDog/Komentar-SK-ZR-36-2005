@@ -20,6 +20,10 @@ Zákon zároveň taxatívne vymenúva jednotlivé zložky manželského spoluži
 
 Jednotlivé povinnosti majú tak osobnú (vernosť, spolužitie, vzájomná úcta), ako aj majetkovú a organizačnú povahu (vzájomná pomoc, spoločná starostlivosť o deti, vytváranie zdravého rodinného prostredia).
 
+**Samostatné hodnotenie manželských povinností.** V bode 12 krajský súd vysvetlil, čo bolo možné vyvodiť zo zhodných vyjadrení manželov o vernosti. Otvorená však zostala otázka vzájomného rešpektovania dôstojnosti. Zistenia o jednej povinnosti tak neposkytli dostatočný podklad na posúdenie miery rozvratu.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
+
 ### § 19 — Zabezpečovanie potrieb rodiny a rozhodovanie o rodinných veciach
 
 > **§ 19**
@@ -37,6 +41,10 @@ Odsek 1 ustanovuje povinnosť oboch manželov podieľať sa na uspokojovaní pot
 Odsek 2 zakotvuje zásadu spoločného rozhodovania manželov o rodinných veciach. Pre prípad, že sa manželia nedohodnú o podstatnej veci, zákon zveruje rozhodnutie súdu, ktorý koná na návrh jedného z manželov. Zákon bližšie nešpecifikuje, čo je „podstatná vec", ide teda o pojem, ktorého obsah sa posudzuje v každom jednotlivom prípade.
 
 Odsek 3 chráni osobnú autonómiu každého z manželov v otázke výkonu povolania a pracovného uplatnenia — ani jeden z manželov nepotrebuje na túto voľbu súhlas druhého. Toto ustanovenie je vo vzájomnom vzťahu s povinnosťou starať sa o uspokojovanie potrieb rodiny podľa odseku 1, keďže voľba povolania sa napokon premieta aj do majetkových pomerov rodiny.
+
+**Skutočný chod domácnosti.** Krajský súd v bodoch 10 a 12 skúmal, čo zistené rozdelenie úloh vypovedá o uspokojovaní potrieb rodiny. Z údaja, kto hradí náklady a kto zabezpečuje stravu, nebolo jasné, či manželia ešte zabezpečujú stravovanie spoločne. Aj túto okolnosť bolo potrebné objasniť pri hodnotení rozvratu.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
 
 ### § 20 — Zastupovanie manžela v bežných veciach
 
@@ -76,6 +84,10 @@ Toto ustanovenie chráni najmä právnu istotu manžela, ktorý sa v dobrej vier
 
 ---
 
+**Dôsledok zániku manželstva pre rozvod.** Pri výklade § 99 CMP krajský súd vychádzal z toho, že smrťou jedného z manželov počas konania zaniká samotné manželstvo. Tým vysvetlil, prečo už súd o rozvode nerozhoduje. Išlo o vysvetlenie zákonného dôvodu, v posudzovanej veci navrhovateľ namietal zdravotný stav.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 2. 2023, [8Co/27/2022](https://obcan.justice.sk/content/public/item/476e6c23-28cf-4884-8314-5fd530b7163b), ECLI:SK:KSKE:2023:8322200130.1.*
+
 ## Piata hlava — Rozvod manželstva
 
 ### § 22 — Základná zásada rozvodu
@@ -107,6 +119,10 @@ Odsek 1 stanovuje jedinú hmotnoprávnu podmienku rozvodu — vážne narušenie
 Odsek 2 ukladá súdu povinnosť zisťovať príčiny, ktoré k rozvratu vzťahov viedli, a na tieto príčiny pri rozhodovaní prihliadať. Zároveň zákon zdôrazňuje, že súd musí pri rozhodovaní o rozvode vždy prihliadnuť na záujem maloletých detí — táto povinnosť je kogentná a nemožno od nej odchýliť.
 
 Odsek 3 dáva súdu explicitné vodidlo pri posudzovaní miery rozvratu — prihliadanie na to, do akej miery manželia porušili povinnosti vyplývajúce z § 18 (základné vzájomné povinnosti manželov) a § 19 (starostlivosť o rodinu a spoločné rozhodovanie). Porušenie týchto povinností jedným alebo oboma manželmi tak môže byť priamym podkladom pre záver o rozvrate manželstva.
+
+**Predčasný záver o obnoviteľnosti spolužitia.** Krajský súd v bodoch 12 a 16 až 19 považoval zistenia o spoločnom bývaní a ochote jedného manžela pracovať na vzťahu za nedostatočné. Chýbalo objasnenie príčin rozvratu, plnenia vzájomných povinností a postoja oboch manželov k obnove spolužitia. Zamietavý rozsudok preto zrušil a vec vrátil.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
 
 ### § 24 — Úprava výkonu rodičovských práv a povinností k maloletému dieťaťu
 
@@ -148,9 +164,9 @@ Odsek 6 chráni informačné právo rodiča, ktorému dieťa nebolo zverené do 
 >
 > *(4) Ak jeden z rodičov opakovane bezdôvodne a zámerne neumožňuje druhému rodičovi styk s maloletým dieťaťom upravený podľa odseku 1 alebo 2, súd môže na návrh niektorého z rodičov zmeniť rozhodnutie o osobnej starostlivosti.*
 >
-> *(5) Ak je to potrebné v záujme maloletého dieťaťa a ak to vyžadujú pomery v rodine, súd môže upraviť styk dieťaťa aj s blízkymi osobami.*
->
-> *(6) Ustanovenia odsekov 1 až 4 sa použijú primerane.*
+> *(5) Ak je to potrebné v záujme maloletého dieťaťa a ak to vyžadujú pomery v rodine, súd môže upraviť styk dieťaťa aj s blízkymi osobami.<sup>6)</sup> Ustanovenia odsekov 1 až 4 sa použijú primerane.*
+
+*Poznámka pod čiarou 6)* § 116 Občianskeho zákonníka.
 
 **Výklad:**
 
@@ -164,7 +180,11 @@ Odsek 4 rieši situáciu mareného styku — ak jeden z rodičov opakovane, bezd
 
 Odsek 5 rozširuje možnosť úpravy styku aj na blízke osoby dieťaťa (napríklad starých rodičov), ak je to potrebné v záujme dieťaťa a vyžadujú to rodinné pomery.
 
-Odsek 6 stanovuje, že ustanovenia odsekov 1 až 4 sa použijú primerane, teda aj na úpravu styku dieťaťa s blízkymi osobami podľa odseku 5 sa vzťahujú obdobné pravidlá ako na styk s rodičmi.
+Podľa druhej vety odseku 5 sa na úpravu styku s blízkymi osobami primerane použijú odseky 1 až 4.
+
+**Dve miesta prevzatia dieťaťa.** Otec namietal, že výber miesta zostal na vôli druhého rodiča. Najvyšší súd pri posúdení konkrétnej úpravy vychádzal z toho, že miesto určovala dochádzka dieťaťa v daný deň. Ak bolo v materskej škole, otec ho prevzal tam, inak pred bydliskom matky. Súdy vychádzali aj z doterajšieho priebehu styku a pripravenosti dieťaťa. Najvyšší súd takúto úpravu v daných pomeroch akceptoval a dovolanie otca zamietol. Z rozhodnutia nemožno vyvodiť právo rodiča jednostranne meniť miesto prevzatia podľa vlastnej voľby.
+
+*NS SR, [8CdoR/9/2025](https://obcan.justice.sk/content/public/item/bdebf251-8614-4600-acbb-f68142aaf824), rozsudok z 26. 11. 2025, ECLI:SK:NSSR:2025:3822204576.1, bod 26 pred bodom 27, body 27.1 až 29 a 31.*
 
 ### § 26 — Zmena rozhodnutia pri zmene pomerov
 
@@ -177,6 +197,10 @@ Odsek 6 stanovuje, že ustanovenia odsekov 1 až 4 sa použijú primerane, teda 
 Ustanovenie vychádza zo zásady, že úprava výkonu rodičovských práv a povinností nie je definitívna, ale musí reagovať na zmenu skutkových okolností. Ak sa zmenia pomery, na základe ktorých bolo pôvodné rozhodnutie alebo dohoda prijaté, súd môže rozhodnutie alebo dohodu zmeniť.
 
 Osobitosťou je, že súd tak môže urobiť aj bez návrhu, teda z vlastnej iniciatívy (ex offo), čo je prejavom osobitnej ochrany záujmu maloletého dieťaťa, ktorého záujem má prednosť pred formálnym dispozičným princípom konania.
+
+**Prechod z materskej školy na základnú školu.** Pri úprave styku viazanej na dochádzku do materskej školy najvyšší súd pripomenul možnosť zmeny rozhodnutia pri zmene pomerov. Výslovne poukázal na očakávaný nástup dieťaťa do základnej školy. V dovolacom konaní pritom sám neurčil nové miesto prevzatia.
+
+*NS SR, [8CdoR/9/2025](https://obcan.justice.sk/content/public/item/bdebf251-8614-4600-acbb-f68142aaf824), rozsudok z 26. 11. 2025, ECLI:SK:NSSR:2025:3822204576.1, body 30 až 31.*
 
 ### § 27 — Priezvisko po rozvode
 

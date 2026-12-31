@@ -24,6 +24,10 @@ Odsek 2 určuje účel manželstva — vytvorenie harmonického a trvalého živ
 
 Odsek 3 zakotvuje predzmluvnú informačnú povinnosť snúbencov navzájom, týkajúcu sa poznania charakterových vlastností a zdravotného stavu. Ide o povinnosť mravnej, nie striktne vynútiteľnej povahy, ktorá je však následne premietnutá do súhlasného vyhlásenia snúbencov pri uzavieraní manželstva (§ 6 ods. 2), kde sa výslovne potvrdzuje, že im nie sú známe okolnosti vylučujúce uzavretie manželstva a že poznajú svoj zdravotný stav.
 
+**Dobrovoľnosť a obnova spolužitia.** Krajský súd v bodoch 14 až 16 premietol dobrovoľnosť vstupu do manželstva aj do hodnotenia vyhliadok na obnovu spolužitia. Za podstatnú považoval ochotu oboch manželov hľadať riešenia. Sám manželstvo nerozviedol, vec vrátil na doplnenie dokazovania.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
+
 ### § 2 — Forma uzavretia manželstva
 
 > **§ 2**
